@@ -1,1 +1,1 @@
-Welcome to the cfocl wiki!
+The _cf4ocl_ online API is available at http://fakenmc.github.io/cf4ocl/docs/html/.
