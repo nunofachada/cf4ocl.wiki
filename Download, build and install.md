@@ -3,7 +3,7 @@
 ### Software dependencies
 
 * [GLib](https://developer.gnome.org/glib/), v2.32 or higher
-* [An OpenCL implementation](opencl_impl)
+* [An OpenCL implementation](OpenCL implementations)
 
 ### Build tools
 
