@@ -3,14 +3,14 @@
 ### Software dependencies
 
 * [GLib](https://developer.gnome.org/glib/), v2.32 or higher
-* An OpenCL implementation
+* [An OpenCL implementation](opencl_impl)
 
 ### Build tools
 
 * C compiler ([GCC](https://gcc.gnu.org/) is _cf4ocl_ reference compiler)
 * [CMake](http://www.cmake.org/)
 * [Git](http://git-scm.com/) (optional, for cloning and version checking)
-* [Doxygen] (optional, for building documentation)
+* [Doxygen](http://www.doxygen.nl/) (optional, for building documentation)
 
 ## Linux
 
