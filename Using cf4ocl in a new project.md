@@ -14,7 +14,7 @@ Source files should first include the _cf4ocl_ header:
 
 If client code uses CMake as its build system, then it is very simple
 to integrate _cf4ocl_. Copy the [Findcf4ocl2.cmake](https://github.com/FakenMC/cf4ocl/blob/master/cmake/Modules/Findcf4ocl2.cmake)
-to your CMake modules folder, then add the following lines to your
+file to your CMake modules folder, then add the following lines to your
 `CMakeLists.txt` file:
 
 ```
@@ -33,7 +33,11 @@ such as Unix Makefiles, Visual Studio, Xcode, Eclipse, etc.
 The [cf4ocl-examples](https://github.com/FakenMC/cf4ocl-examples)
 project follows this approach.
 
-#### GNU Make
+#### Manually
+
+If you prefer to manually set build options, directly in the
+compiler/linker options, in a makefile or in your IDE, follow these
+guidelines.
 
 ##### Compiling
 
@@ -57,3 +61,13 @@ necessary to specify the location of respective shared libraries with
 the `-L` flag. For GLib, `pkgconfig` is again the preferred approach:
 
     `pkg-config --libs glib-2.0`
+
+##### Example with gcc
+
+For example, to compile a simple program which uses _cf4ocl_ with gcc,
+one could do:
+
+    $ gcc -std=c99 `pkg-config --cflags glib-2.0` myprog.c -o myprog -lcf4ocl2 `pkg-config --libs glib-2.0` -lOpenCL
+
+This command will build (compile and link) the program, assuming both
+OpenCL and _cf4ocl_ shared libraries are in gcc's search path.
