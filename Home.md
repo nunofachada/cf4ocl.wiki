@@ -2,4 +2,4 @@
     * http://fakenmc.github.io/cf4ocl/docs/latest
 * The old v1.3.x branch API is available at:
     * http://fakenmc.github.io/cf4ocl/docs/v1.3.2.
-* [Download, build and install](Download, build and install)
+* [Download, build and install](Download, build and install from source)
