@@ -1,5 +1,5 @@
 Since version 2.0.0-beta.1, _cf4ocl_ is also distributed in binary
-format (available at the [releases page](https://github.com/FakenMC/cf4ocl/releases).
+format (available at the [releases page](https://github.com/FakenMC/cf4ocl/releases)).
 This avoids [building cf4ocl from source](Build and install from source).
 However, the user still needs to have the _cf4ocl_ dependencies
 installed, namely OpenCL and GLib.

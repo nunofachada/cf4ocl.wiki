@@ -1,26 +1,11 @@
-1\.  [Requirements](#requirements)  
-1.1\.  [Software dependencies](#softwaredependencies)  
-1.2\.  [Build tools](#buildtools)  
-1.3\.  [Installing the requirements](#installingtherequirements)  
-2\.  [Build from source](#buildfromsource)  
-2.1\.  [Get cf4ocl](#getcf4ocl)  
-2.2\.  [Configure and generate build files](#configureandgeneratebuildfiles)  
-2.3\.  [Build cf4ocl from source](#buildcf4oclfromsource)  
+## Requirements
 
-<a name="requirements"></a>
-
-## 1\. Requirements
-
-<a name="softwaredependencies"></a>
-
-### 1.1\. Software dependencies
+### Software dependencies
 
 * [GLib](https://developer.gnome.org/glib/), v2.32 or higher
 * [An OpenCL implementation](OpenCL implementations)
 
-<a name="buildtools"></a>
-
-### 1.2\. Build tools
+### Build tools
 
 * C compiler (_cf4ocl_ has been tested with [GCC](https://gcc.gnu.org/), 
 [Clang](http://clang.llvm.org/) and 
@@ -28,9 +13,7 @@
 * [CMake](http://www.cmake.org/)
 * [Git](http://git-scm.com/) (optional, for cloning and version checking)
 
-<a name="installingtherequirements"></a>
-
-### 1.3\. Installing the requirements
+### Installing the requirements
 
 The following table describes, for several OSes, the package names or 
 binary locations of the libraries and tools used for building _cf4ocl_ 
@@ -47,13 +30,9 @@ from source:
 Documentation dependencies and build options and are discussed in 
 [another page](Build docs).
 
-<a name="buildfromsource"></a>
+## Build from source
 
-## 2\. Build from source
-
-<a name="getcf4ocl"></a>
-
-### 2.1\. Get cf4ocl
+### Get cf4ocl
 
 If **git** is installed, clone _cf4ocl_ into your work folder:
 
@@ -62,9 +41,7 @@ If **git** is installed, clone _cf4ocl_ into your work folder:
 Otherwise, [download](https://github.com/FakenMC/cf4ocl/archive/master.zip)
 the source code, and unzip to the desired folder.
 
-<a name="configureandgeneratebuildfiles"></a>
-
-### 2.2\. Configure and generate build files
+### Configure and generate build files
 
 Run the CMake GUI. Point the source code location to the cloned 
 or downloaded folder. Specify where to build the binaries as a folder
@@ -95,9 +72,7 @@ usage pattern. With `cmake`, build options must either be specified when
 invoking the command itself (using the `-D` option), or by specifying 
 wizard mode with the `-i` option.
 
-<a name="buildcf4oclfromsource"></a>
-
-### 2.3\. Build cf4ocl from source
+### Build cf4ocl from source
 
 If the selected generator is a command-line tool (e.g. Make or Ninja),
 simply invoke it within the `build` folder. For example, for the "Unix

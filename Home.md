@@ -1,24 +1,14 @@
-1\.  [Installing cf4ocl](#installingcf4ocl)  
-2\.  [Using cf4ocl](#usingcf4ocl)  
-3\.  [Contributing to cf4ocl](#contributingtocf4ocl)  
-
-<a name="installingcf4ocl"></a>
-
-### 1\. Installing cf4ocl
+### Installing cf4ocl
 
 * [Build and install from source](Build and install from source)
 * [Install the binaries](Install the binaries)
 
-<a name="usingcf4ocl"></a>
-
-### 2\. Using cf4ocl
+### Using cf4ocl
 
 * [Using cf4ocl in a new project](Using cf4ocl in a new project)
 * [cf4ocl 2.0.0 beta API](http://fakenmc.github.io/cf4ocl/docs/latest)
 
-<a name="contributingtocf4ocl"></a>
-
-### 3\. Contributing to cf4ocl
+### Contributing to cf4ocl
 
 We appreciate any feedback. Currently we're seeking help to aid us in
 the packaging process, namely:
