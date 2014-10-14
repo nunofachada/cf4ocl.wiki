@@ -19,10 +19,11 @@ If these tools are found, a number of CMake options for generating
 documentation are made available, namely:
 
 * `DOC_GENERATE_HTML` - Generate HTML documentation
-* `DOC_GENERATE_LATEX` - Generate Latex documentation
+* `DOC_GENERATE_LATEX` - Generate LaTeX documentation
 * `DOC_GENERATE_PDF` - Generate PDF documentation (only available if 
 `DOC_GENERATE_LATEX` is set to ON and if the `make`, `pdflatex` and 
-`makeindex` programs are found)
+`makeindex` programs are found); requires a complete LaTeX installation
+to work properly
 * `DOC_GENERATE_MAN` - Generate man pages (Linux/OSX only)
 * `DOC_OPENCL_FUNCTION_URLS` - Add links to the OpenCL API when OpenCL
 functions are referenced in the documentation (Linux/OSX only)
@@ -35,8 +36,11 @@ CMake `Unix Makefiles` generator, the documentation can be generated
 with the following command, assuming you're in the `build` folder:
 
     $ make doc
-    
-TODO: Documentation installation and packaging...
+   
+For each `DOC_GENERATE_<format>` variable set to ON, there is a 
+corresponding `DOC_INSTALL_<format>` variable. Set it to ON to install 
+or package the documentation in the respective format.
+
 
 
 
