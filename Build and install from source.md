@@ -44,7 +44,7 @@ the source code, and unzip to the desired folder.
 ### Configure and generate build files
 
 Run the CMake GUI. Point the source code location to the cloned 
-or downloaded folder. Specify where to build the binaries as a folder
+or extracted folder. Specify where to build the binaries as a folder
 of your choice (should not be the same as the source code location; 
 it's usually a folder named `build` inside that location).
 
@@ -53,10 +53,10 @@ Unix Makefiles, Xcode, Visual Studio, etc.). If all goes well, CMake is
 able to find the required dependencies. If not, you'll have to provide
 this information. The remaining build options can be changed from this
 menu. The defaults are usually OK, but browse through them to confirm. 
-For example, it's a good idea to disable the `USE_PKGCONFIG` option on 
-Windows. Press 'Configure' again, and then press 'Generate'.
+For example, it's a good idea to disable the `GLIB_USE_PKGCONFIG` option
+on Windows. Press 'Configure' again, and then press 'Generate'.
 
-Alternatively use the CMake text interface, `ccmake`, or the CMake
+Alternatively, use the CMake text interface, `ccmake`, or the CMake
 command-line interface, `cmake`. Manually create the `build` 
 folder and `cd` into it. Then invoke `cmake` or `ccmake`, specifying the
 desired generator and the source code location. If you created the 
@@ -85,29 +85,28 @@ way.
 
 At this time, and without installing _cf4ocl_ you can run the tests,
 examples or utilities, which are in the `./src/tests`, `./src/examples` 
-and `./src/utils` folders, respectively. If a library not found error
-occurs, make sure the executables can find the _cf4ocl_ shared library
-(and the remaining dependencies, OpenCL and Glib). For example, if
-using the "Unix Makefiles" generator, prepend 
+and `./src/utils` folders, respectively. If a "library not found" or 
+similar error occurs, make sure the executables can find the _cf4ocl_ 
+shared library (and the remaining dependencies, OpenCL and Glib). For 
+example, if using the "Unix Makefiles" generator, prepend 
 `LD_LIBRARY_PATH=$LD_LIBRARY_PATH:./src/cf4ocl2` to the binary location,
 e.g.:
 
     $ LD_LIBRARY_PATH=$LD_LIBRARY_PATH:./src/cf4ocl2/ ./src/examples/canon
 
-`cf4ocl` can be installed to the location specified in the
-`CMAKE_INSTALL_PREFIX` CMake variable by building the `install` target 
-(which defaults to a system-wide location). For example, if using the 
+_cf4ocl_ can be installed to the location specified in the
+`CMAKE_INSTALL_PREFIX` CMake variable (which defaults to a system-wide 
+location) by building the `install` target. For example, if using the 
 "Unix Makefiles" generator, installation of _cf4ocl_ to a system-wide 
 location can be accomplished by running the following command:
 
     $ sudo make install
 
-To make sure the _cf4ocl_ library is found when building client code, 
-it may be necessary to run additional commands depending on the OS. For
-Linux this would consist of typing the command `sudo ldconfig`, assuming
-the _cf4ocl_ is installed system-wide; on Windows, the _cf4ocl_ DLL
-should be registered with `regsvr32.exe`. 
+To make sure the _cf4ocl_ library is found by third-party code, it may 
+be necessary to run additional commands depending on the OS. For Linux 
+this would consist of typing the command `sudo ldconfig`, assuming 
+_cf4ocl_ is installed system-wide; on Windows, the _cf4ocl_ DLL should 
+be registered with `regsvr32.exe`. 
 
 To uninstall _cf4ocl_ remove the files listed in the 
 `install_manifest.txt` file which is created in the `build` folder.
-
