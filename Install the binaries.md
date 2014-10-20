@@ -25,7 +25,7 @@ In the future, we hope to provide complete binary packages or simpler
 installation methods. More specifically, we're currently seeking help
 to:
 
-* Add _cf4ocl_ to Debian, Fedora and other Linux distributions.
+* Add _cf4ocl_ to [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080), Fedora and other Linux distributions.
 * Provide complete binary DEB and RPM and other Linux binary or source 
 distribution formats for download.
 * Have a [Homebrew](http://brew.sh/) formula for OS X.
