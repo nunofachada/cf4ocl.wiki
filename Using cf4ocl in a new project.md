@@ -62,12 +62,14 @@ the `-L` flag. For GLib, `pkgconfig` is again the preferred approach:
 
     `pkg-config --libs glib-2.0`
 
-##### Example with gcc
+##### Example with gcc or Clang
 
 For example, to compile a simple program which uses _cf4ocl_ with gcc,
 one could do:
 
-    $ gcc -std=c99 `pkg-config --cflags glib-2.0` myprog.c -o myprog -lcf4ocl2 `pkg-config --libs glib-2.0` -lOpenCL
+    $ gcc `pkg-config --cflags glib-2.0` myprog.c -o myprog -lcf4ocl2 `pkg-config --libs glib-2.0` -lOpenCL
 
 This command will build (compile and link) the program, assuming both
-OpenCL and _cf4ocl_ shared libraries are in gcc's search path.
+OpenCL and _cf4ocl_ shared libraries are in gcc's search path. With
+Clang the command is the same, just replace `gcc` with `clang`. OSX
+users should replace `-lOpenCL` with `-framework OpenCL`.
