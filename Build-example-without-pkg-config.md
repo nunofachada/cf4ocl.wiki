@@ -19,6 +19,7 @@ Then, for each target, specify _cf4ocl_ as a link library:
 ```
 add_executable(myprog myprog.c)
 target_link_libraries(myprog ${CF4OCL2_LIBRARIES})
+```
 
 #### Manually
 
