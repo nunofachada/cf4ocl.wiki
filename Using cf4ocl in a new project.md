@@ -39,6 +39,13 @@ pkg_check_modules(CF4OCL2 REQUIRED cf4ocl2>=2.0.0)
 include_directories(${CF4OCL2_INCLUDE_DIRS})
 ```
 
+Then, for each target, specify _cf4ocl_ as a link library:
+
+```
+add_executable(myprog myprog.c)
+target_link_libraries(myprog ${CF4OCL2_LIBRARIES})
+```
+
 CMake can then create the project or build files for several targets
 such as Unix Makefiles, Visual Studio, Xcode, Eclipse, etc.
 
@@ -73,4 +80,9 @@ For example, to compile and link a simple program which uses _cf4ocl_
 with gcc or clang, one could do:
 
     $ gcc `pkg-config --cflags cf4ocl2` myprog.c -o myprog `pkg-config --libs cf4ocl2`
+
+### Additional notes
+
+You can try this with the `mysum` program described in the
+[tutorial](http://fakenmc.github.io/cf4ocl/docs/latest/tut.html).
 
