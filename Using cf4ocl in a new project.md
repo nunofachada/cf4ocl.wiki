@@ -10,21 +10,33 @@ Source files should first include the _cf4ocl_ header:
 
 ### Compiling and linking
 
+The following assumes a working installation of the [pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/)
+build tool, which is usually bundled with `GLib`. If this is not the case,
+or if you prefer not to use this tool (e.g., it doesn't play that well
+with Visual Studio), check [this page](Build without pkg-config) for an
+alternative approach.
+
+If `pkg-config` can't find _cf4ocl_, make sure the `cf4ocl2.pc` file is
+in its search path. For example, if _cf4ocl2_ was installed in
+`/usr/local/` (which is not a default library search path in some OSes),
+one would first set the `PKG_CONFIG_PATH` environment variable with the
+appropriate value:
+
+    $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+
 #### CMake
 
 If client code uses CMake as its build system, then it is very simple
-to integrate _cf4ocl_. Copy the [Findcf4ocl2.cmake](https://github.com/FakenMC/cf4ocl/blob/master/cmake/Modules/Findcf4ocl2.cmake)
-file to your CMake modules folder, then add the following lines to your
+to integrate _cf4ocl_. Simply add the following lines to your
 `CMakeLists.txt` file:
 
 ```
 # Find required libraries
 find_package(PkgConfig REQUIRED)
-find_package(cf4ocl2 REQUIRED)
-pkg_check_modules(GLIB REQUIRED glib-2.0>=2.32.1)
+pkg_check_modules(CF4OCL2 REQUIRED cf4ocl2>=2.0.0)
 
 # Library include directories
-include_directories(${GLIB_INCLUDE_DIRS} ${CF4OCL2_INCLUDE_DIRS})
+include_directories(${CF4OCL2_INCLUDE_DIRS})
 ```
 
 CMake can then create the project or build files for several targets
@@ -42,34 +54,23 @@ guidelines.
 ##### Compiling
 
 Depending on how _cf4ocl_ was installed, it may be necessary to specify
-the location of the _cf4ocl_ header with the `-I` flag. The same is true
-for the GLib and OpenCL headers, which are included by the _cf4ocl_
-header. For GLib, instead of directly specifying the header location,
-it is also possible to use `pkgconfig` instead:
+the location of the _cf4ocl_ header (and the headers of the _cf4ocl_
+dependencies) with the `-I` flag. These can be obtained with `pkg-config`:
 
-    `pkg-config --cflags glib-2.0`
+    pkg-config --cflags cf4ocl2
 
 ##### Linking
 
-It is necessary to specify the use of _cf4ocl_ and OpenCL with the `-l`
-flag, e.g.:
+It is necessary to specify _cf4ocl_ (and other libraries) with the
+`-l` (and possibly `-L`) flags. Using `pkgconfig`, this is again a
+simple process:
 
-    -lcf4ocl2 -lOpenCL
-
-Again, depending on how _cf4ocl_ and OpenCL are installed, it may be
-necessary to specify the location of respective shared libraries with
-the `-L` flag. For GLib, `pkgconfig` is again the preferred approach:
-
-    `pkg-config --libs glib-2.0`
+    pkg-config --libs cf4ocl2
 
 ##### Example with gcc or Clang
 
-For example, to compile a simple program which uses _cf4ocl_ with gcc,
-one could do:
+For example, to compile and link a simple program which uses _cf4ocl_
+with gcc or clang, one could do:
 
-    $ gcc `pkg-config --cflags glib-2.0` myprog.c -o myprog -lcf4ocl2 `pkg-config --libs glib-2.0` -lOpenCL
+    $ gcc `pkg-config --cflags cf4ocl2` myprog.c -o myprog `pkg-config --libs cf4ocl2`
 
-This command will build (compile and link) the program, assuming both
-OpenCL and _cf4ocl_ shared libraries are in gcc's search path. With
-Clang the command is the same, just replace `gcc` with `clang`. OSX
-users should replace `-lOpenCL` with `-framework OpenCL`.
