@@ -66,8 +66,10 @@ to specify them as link libraries.
 
 #####  Specify dependencies directly
 
-In this case you specify the dependencies but CMake will not try to find
-them for you. Add the following lines to your `CMakeLists.txt` file:
+In this case you specify the dependencies, but most likely their
+locations will have to be set manually. This method is not recommended
+and may not work properly on some systems. Add the following lines to
+your `CMakeLists.txt` file:
 
 ```cmake
 # GLib
