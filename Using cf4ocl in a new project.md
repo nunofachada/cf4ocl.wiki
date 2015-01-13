@@ -1,4 +1,4 @@
-This guide presumes you have _cf4ocl_ installed in your system.
+This guide presumes you have [cf4ocl installed in your system](Build-and-install-from-source).
 
 ### Include header
 
@@ -24,13 +24,21 @@ appropriate value:
 
     $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
+There are two ways of using _cf4ocl_ in your project:
+
+* Using the [CMake](http://www.cmake.org/) build framework.
+* Manually specifying compiler options in the command line.
+
+The latter option gives a good idea of how to specify these dependencies
+with other build systems.
+
 #### CMake
 
-If client code uses CMake as its build system, then it is very simple
+If client code uses CMake as its build system, then it's very simple
 to integrate _cf4ocl_. Simply add the following lines to your
 `CMakeLists.txt` file:
 
-```
+```cmake
 # Find required libraries
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(CF4OCL2 REQUIRED cf4ocl2>=2.0.0)
@@ -41,7 +49,7 @@ include_directories(${CF4OCL2_INCLUDE_DIRS})
 
 Then, for each target, specify _cf4ocl_ as a link library:
 
-```
+```cmake
 add_executable(myprog myprog.c)
 target_link_libraries(myprog ${CF4OCL2_LIBRARIES})
 ```
