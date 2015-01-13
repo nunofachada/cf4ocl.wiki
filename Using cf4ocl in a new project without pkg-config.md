@@ -78,7 +78,7 @@ set(GLIB_INCLUDE_DIRS "${GLIB_INCLUDE_DIR}" "${GLIB_CONFIG_INCLUDE_DIR}")
 
 # OpenCL
 find_library(OPENCL_LIBRARIES OpenCL) # Not required if you don't use OpenCL functions directly
-find_path(OPENCL_INCLUDE_DIR CL/cl.h) # Might not be required if the OpenCL headers are available system-wide
+find_path(OPENCL_INCLUDE_DIRS CL/cl.h) # Might not be required if the OpenCL headers are available system-wide
 # For OSX replace CL/cl.h with OpenCL/cl.h in the above command
 
 # cf4ocl2
