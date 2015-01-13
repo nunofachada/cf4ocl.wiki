@@ -51,7 +51,7 @@ Then, for each target, specify _cf4ocl_ as a link library:
 
 ```cmake
 add_executable(myprog myprog.c)
-target_link_libraries(myprog ${CF4OCL2_LIBRARIES})
+target_link_libraries(myprog ${CF4OCL2_LDFLAGS})
 ```
 
 CMake can then create the project or build files for several targets
