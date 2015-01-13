@@ -1,13 +1,14 @@
+<!--
 Since version 2.0.0-beta.1, _cf4ocl_ is also distributed in binary
 format (available at the [releases page](https://github.com/FakenMC/cf4ocl/releases)).
 This avoids [building cf4ocl from source](Build and install from source).
 However, the user still needs to have the _cf4ocl_ dependencies
 installed, namely OpenCL and GLib.
 
-The following table describes, for several OSes, the package names or 
-binary locations of the libraries and tools used for: (a) running 
-_cf4ocl_ based applications (such as the provided utilities, 
-[ccl_devinfo](http://fakenmc.github.io/cf4ocl/docs/latest/index.html#ug_devinfo) 
+The following table describes, for several OSes, the package names or
+binary locations of the libraries and tools used for: (a) running
+_cf4ocl_ based applications (such as the provided utilities,
+[ccl_devinfo](http://fakenmc.github.io/cf4ocl/docs/latest/index.html#ug_devinfo)
 and [ccl_kerninfo](http://fakenmc.github.io/cf4ocl/docs/latest/index.html#ug_kerninfo));
 and, (b) developing _cf4ocl_ based applications.
 
@@ -20,18 +21,19 @@ and, (b) developing _cf4ocl_ based applications.
 | OS X (both)                 | _glib_ [homebrew](http://brew.sh/) formula | Included in OS |
 | Windows (runtime)           | GLib [32](http://www.gtk.org/download/win32.php) or/and [64](http://www.gtk.org/download/win64.php)-bit runtimes | [An OpenCL runtime](OpenCL implementations) |
 | Windows (development)       | GTK+ 3.x [32](http://www.gtk.org/download/win32.php) or/and [64](http://www.gtk.org/download/win64.php)-bit all-in-one bundles | [An OpenCL SDK](OpenCL implementations) |
+-->
 
 In the future, we hope to provide complete binary packages or simpler
-installation methods. More specifically, we're currently seeking help
-to:
+installation methods than building or installing from source. More
+specifically, we're currently seeking help to:
 
 * Add _cf4ocl_ to [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080), Fedora and other Linux distributions.
-* Provide complete binary DEB and RPM and other Linux binary or source 
+* Provide complete binary DEB and RPM and other Linux binary or source
 distribution formats for download.
 * Have a [Homebrew](http://brew.sh/) formula for OS X.
 * Provide a Windows installer containing all the GLib dependency.
 
-At the moment, the CMake build process can produce Linux DEBs and RPMs, 
-as well as Windows .EXE installers. However the created packages are 
-still not perfect, so they are not yet included in the releases (the 
+At the moment, the CMake build process can produce Linux DEBs and RPMs,
+as well as Windows .EXE installers. However the created packages are
+still not perfect, so they are not yet included in the releases (the
 DEBs are working quite well though).
