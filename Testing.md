@@ -15,3 +15,4 @@ Tests for the command-line utilities are implemented with the
 * Examples of how to run tests after building _cf4ocl_
 * Specify device used in tests (either in compile time or runtime)
 * Debug with G_MESSAGES_DEBUG
+* With MSYS, invoke BATS with `/usr/local/libexec/bats`
