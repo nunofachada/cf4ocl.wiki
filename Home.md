@@ -11,17 +11,15 @@
 
 ### Contributing to cf4ocl
 
-We appreciate any feedback. Currently we're seeking help to aid us in
-the packaging process, namely:
+We have a number of open [issues](https://github.com/fakenmc/cf4ocl/issues), and
+help is also welcome in packaging _cf4ocl_, namely for:
 
-* Add _cf4ocl_ to [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080),
-Fedora and other Linux distributions.
-* Provide complete binary DEB and RPM and other Linux binary or source
-distribution formats for download.
-* Have a [Homebrew](http://brew.sh/) formula for OS X.
-* Provide a Windows installer containing all the GLib dependency.
+* [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080),
+Fedora, Arch and other Linux distributions.
+* FreeBSD and other BSD distributions.
+* Provide binary packages for direct download (Linux, Windows, FreeBSD).
+* Provide a [Homebrew](http://brew.sh/) formula for OS X.
 
-At the moment, the CMake build process can produce Linux DEBs and RPMs,
-as well as Windows .EXE installers. However the created packages are
-still not perfect, so they are not yet included in the releases (the
-DEBs are working quite well though).
+At the moment, the CMake build process can produce Linux DEBs and RPMs, as well
+as Windows .EXE installers. However the created packages are still not perfect
+for distribution, so they are not yet included in the releases.

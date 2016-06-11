@@ -24,16 +24,15 @@ and, (b) developing _cf4ocl_ based applications.
 -->
 
 In the future, we hope to provide complete binary packages or simpler
-installation methods than building or installing from source. More
-specifically, we're currently seeking help to:
+installation methods than building or installing from source. More specifically,
+we're currently seeking help to:
 
-* Add _cf4ocl_ to [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080), Fedora and other Linux distributions.
-* Provide complete binary DEB and RPM and other Linux binary or source
-distribution formats for download.
+* Add _cf4ocl_ to [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080),
+Fedora and other Linux distributions.
+* Provide complete Linux binaries in deb, rpm and other packaging formats.
 * Have a [Homebrew](http://brew.sh/) formula for OS X.
-* Provide a Windows installer containing all the GLib dependency.
+* Provide a Windows installer containing the required dependencies.
 
-At the moment, the CMake build process can produce Linux DEBs and RPMs,
-as well as Windows .EXE installers. However the created packages are
-still not perfect, so they are not yet included in the releases (the
-DEBs are working quite well though).
+At the moment, the CMake build process can produce Linux DEBs and RPMs, as well
+as Windows .EXE installers. However the created packages are not quite perfect,
+so they are not yet included in the releases.

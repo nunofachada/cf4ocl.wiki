@@ -12,8 +12,7 @@ Source files should first include the _cf4ocl_ header:
 
 The following assumes a working installation of the [pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/)
 build tool, which is usually bundled with `GLib`. If this is not the case,
-or if you prefer not to use this tool (e.g., it doesn't play that well
-with Visual Studio), check [this page](Using-cf4ocl-in-a-new-project-without-pkg-config)
+or if you prefer not to use this tool, click [here](Using-cf4ocl-in-a-new-project-without-pkg-config)
 for an alternative approach.
 
 If `pkg-config` can't find _cf4ocl_, make sure the `cf4ocl2.pc` file is
