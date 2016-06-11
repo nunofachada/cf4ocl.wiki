@@ -133,8 +133,8 @@ The first two steps are easy to get wrong. One of the simplest approaches
 consists of installing [MSYS2](https://msys2.github.io/), carefully following
 the instructions on the website, and then install GLib, the GCC toolchain, Git
 and other utilities from the MSYS terminal. The following commands install
-everything that is required for building, testing and installing _cf4ocl_ on 32
-and 64-bits platforms:
+everything required for building, testing and installing _cf4ocl_ on 32 and
+64-bits platforms:
 
 * Install GLib:
 
@@ -147,7 +147,7 @@ and 64-bits platforms:
 
 * Install required command-line utilities:
 
-`$ pacman -S git bc grep ctags curl findutils sed gzip gawk cflow sort cat`
+`$ pacman -S git bc grep ctags curl findutils sed gzip gawk`
 
 * Install [BATS](https://github.com/sstephenson/bats) (required for
 [testing](Testing) the utilities):
@@ -161,8 +161,8 @@ $ ./install.sh /usr/local
 For 32-bit builds, add the MinGW Win32 path (e.g., `C:\msys64\mingw32\bin`) to
 the Windows system path. For 64-builds add the MinGW Win64 path instead (e.g.,
 `C:\msys64\mingw64\bin`). Use one path or another, but never both at the same
-time. Go to "Advanced system settings > Environment Variables > System variables
-> Path" in order to edit the Windows system path.
+time. Go to "Advanced system settings > Environment Variables > System
+variables > Path" in order to edit the Windows system path.
 
 With everything set up, follow the instruction in the section
 [Build from source](#buildfromsource) using one of the "MinGW Makefiles"
