@@ -40,12 +40,24 @@ The index of all devices present in the system can be determined with the
 
 ### Command-line utilities tests
 
-Tests for the command-line utilities are implemented with the [bats] testing
-framework.
+Tests for the command-line utilities, [ccl_c] and [ccl_devinfo], are implemented
+with the [bats] testing framework.
 
-* Examples of how to run tests after building _cf4ocl_
-* With MSYS, invoke BATS with `/usr/local/libexec/bats`
-* Specify device used in tests (either in compile time or runtime)
+After [building _cf4ocl_ from source][build-source] the test scripts for the
+_cf4ocl_ utilities are placed in the `tests/utils` folder within the build
+directory. The tests are performed with the `bats` command:
+
+`$ bats ./test/utils`
+
+The main device used for the utilities tests is specified in the same manner as
+in the unit tests, i.e., either in the build configuration and/or as an
+environment variable. For example, the following command runs the utilities
+tests against device #2:
+
+`$ CCL_TEST_DEVICE_INDEX=2 bats ./test/utils`
+
+On Windows, within the [MSYS2] shell, the `bats` command may have to be invoked
+as `/usr/local/libexec/bats`.
 
 ### Debugging flags and environment variables
 
@@ -56,9 +68,12 @@ framework.
 [bats]: https://github.com/sstephenson/bats "Bats: Bash Automated Testing System"
 [build-source]: Build-and-install-from-source#buildfromsource "Build and install from source"
 [bugs]: OpenCL-bugs.md "Bugs in OpenCL implementations"
+[ccl_c]: https://github.com/fakenmc/cf4ocl/blob/master/src/utils/ccl_c.c "ccl_c"
+[ccl_devinfo]: https://github.com/fakenmc/cf4ocl/blob/master/src/utils/ccl_devinfo.c "ccl_devinfo"
 [context-create]: https://www.khronos.org/registry/cl/sdk/2.1/docs/man/xhtml/clCreateContext.html "clCreateContext()"
 [context-release]: https://www.khronos.org/registry/cl/sdk/2.1/docs/man/xhtml/clReleaseContext.html "clReleaseContext()"
 [gtester]: https://developer.gnome.org/glib/stable/gtester.html "GTester"
 [glib-test]: https://developer.gnome.org/glib/stable/glib-Testing.html "GLib Testing Framework"
+[MSYS2]: https://msys2.github.io/ "MSYS2"
 [OpenCL implementations]: OpenCL-implementations.md "OpenCL implementations"
 [OpenCL stub]: https://github.com/fakenmc/cf4ocl/tree/master/tests/lib/ocl_stub "OpenCL stub"
