@@ -89,7 +89,7 @@ for tracking possible memory leaks.
 
 [bats]: https://github.com/sstephenson/bats "Bats: Bash Automated Testing System"
 [build-source]: Build-and-install-from-source#buildfromsource "Build and install from source"
-[bugs]: OpenCL-bugs.md "Bugs in OpenCL implementations"
+[bugs]: OpenCL-bugs "Bugs in OpenCL implementations"
 [canon]: https://github.com/fakenmc/cf4ocl/blob/master/src/examples/canon.c "canon"
 [ccl_c]: https://github.com/fakenmc/cf4ocl/blob/master/src/utils/ccl_c.c "ccl_c"
 [ccl_devinfo]: https://github.com/fakenmc/cf4ocl/blob/master/src/utils/ccl_devinfo.c "ccl_devinfo"
@@ -100,5 +100,5 @@ for tracking possible memory leaks.
 [glib-running]: https://developer.gnome.org/glib/stable/glib-running.html "Running GLib applications"
 [glib-test]: https://developer.gnome.org/glib/stable/glib-Testing.html "GLib Testing Framework"
 [MSYS2]: https://msys2.github.io/ "MSYS2"
-[OpenCL implementations]: OpenCL-implementations.md "OpenCL implementations"
+[OpenCL implementations]: OpenCL-implementations "OpenCL implementations"
 [OpenCL stub]: https://github.com/fakenmc/cf4ocl/tree/master/tests/lib/ocl_stub "OpenCL stub"
