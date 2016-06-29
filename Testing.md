@@ -71,12 +71,12 @@ system.
 
 ### Flags and environment variables for debugging
 
-Since _cf4ocl_ heavily relies on [glib], some of the same debugging
-[techniques][glib-running] used for the latter can also be used for _cf4ocl_
-applications. For example, setting the log domain to `cf4ocl2` will cause
-_cf4ocl_ functions to print debug messages. These messages allow, in case of
-errors, to obtain the full stack trace of the error. The following command
-executes the [canon] example with _cf4ocl_ log messages turned on:
+Since _cf4ocl_ heavily relies on [glib], the associated debugging
+[techniques][glib-running] can also be used for debugging _cf4ocl_ applications.
+For example, setting the log domain to `cf4ocl2` will cause _cf4ocl_ functions
+to print debug messages. These messages allow, in case of errors, to obtain the
+full stack trace of the error. The following command executes the [canon]
+example with _cf4ocl_ log messages turned on:
 
 `G_MESSAGES_DEBUG=cf4ocl2 ./src/examples/canon`
 
@@ -86,6 +86,11 @@ debugging option, `DEBUG_OBJ_LIFETIME`, is made available in the build
 configuration. If this option is set to `ON`, the referencing and dereferencing
 of all _cf4ocl_ wrapper objects is logged in the debug stream, which is useful
 for tracking possible memory leaks.
+
+The library tests have a specific log domain, `ccl-tests`, which can be set
+alternatively or in tandem with the `cf4ocl2` domain. For example:
+
+`$ G_MESSAGES_DEBUG=cf4ocl2,ccl-tests gtester -k ./test/lib/test_*`
 
 [bats]: https://github.com/sstephenson/bats "Bats: Bash Automated Testing System"
 [build-source]: Build-and-install-from-source#buildfromsource "Build and install from source"
