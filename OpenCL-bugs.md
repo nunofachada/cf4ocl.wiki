@@ -1,6 +1,7 @@
 This page lists bugs detected by [testing](Testing) _cf4ocl_ on a number of
-OpenCL implementations detected with _cf4ocl_. It is not an exaustive list of
-bugs. Last updated: 29 June 2016.
+OpenCL implementations. It is not an exaustive list of bugs.
+
+_Last updated: 29 June 2016._
 
 ### NVidia
 
