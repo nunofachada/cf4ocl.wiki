@@ -50,13 +50,13 @@ Then, for each target, specify _cf4ocl_ as a link library:
 
 ```cmake
 add_executable(myprog myprog.c)
-target_link_libraries(myprog ${CF4OCL2_LDFLAGS})
+target_link_libraries(myprog ${CF4OCL2_LIBRARIES})
 ```
 
 CMake can then create the project or build files for several targets
 such as Unix Makefiles, Visual Studio, Xcode, Eclipse, etc.
 
-The [cf4ocl-examples](https://github.com/FakenMC/cf4ocl-examples)
+The [cf4ocl-examples](https://github.com/fakenmc/cf4ocl-examples)
 project follows this approach.
 
 #### Manually
@@ -91,5 +91,5 @@ with gcc or clang, one could do:
 ### Additional notes
 
 You can try this with the `mysum` program described in the
-[tutorial](http://fakenmc.github.io/cf4ocl/docs/latest/tut.html).
+[tutorial](http://www.fakenmc.com/cf4ocl/docs/latest/tut.html).
 

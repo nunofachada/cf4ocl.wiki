@@ -94,7 +94,7 @@ to the program invocation, e.g.:
 
 _cf4ocl_ can be installed to the location specified in the
 `CMAKE_INSTALL_PREFIX` CMake variable (which defaults to a system-wide location)
-by building the `install` target. For example, if using the "Unix Makefiles"
+by invoking the `install` target. For example, if using the "Unix Makefiles"
 generator, installation of _cf4ocl_ to a system-wide location can be
 accomplished by running the following command:
 
@@ -118,7 +118,7 @@ with Visual Studio are not directly supported, but you're welcome to try. The
 generic steps for preparing your Windows installation for building _cf4ocl_ are
 as follows:
 
-1. Install [MinGW](http://www.mingw.org/) and/or 
+1. Install [MinGW](http://www.mingw.org/) and/or
    [MinGW-w64](http://mingw-w64.sourceforge.net/).
 2. Install GTK+ 3.x [32](http://www.gtk.org/download/win32.php) or/and
    [64](http://www.gtk.org/download/win64.php)-bit all-in-one bundles.
@@ -126,7 +126,7 @@ as follows:
 4. Install [Git](http://git-scm.com/downloads).
 5. Make sure you have installed an OpenCL SDK which provides the OpenCL
    development libraries and headers, such as [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/).
-6. Follow the instruction in the previous section,
+6. Follow the instructions in the previous section,
    [Build from source](#buildfromsource), using the "MinGW Makefiles" generator.
 
 The first two steps are easy to get wrong. One of the simplest approaches
@@ -151,7 +151,7 @@ everything required for building, testing and installing _cf4ocl_ on 32 and
 
 * Install [BATS](https://github.com/sstephenson/bats) (required for
 [testing](Testing) the utilities):
-  
+
 ```
 $ git clone https://github.com/sstephenson/bats.git
 $ cd bats

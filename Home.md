@@ -6,8 +6,8 @@
 ### Using cf4ocl
 
 * [Using cf4ocl in a new project](Using cf4ocl in a new project)
-* [cf4ocl 2.0.0 API](http://fakenmc.github.io/cf4ocl/docs/latest)
-* [Tutorial](http://fakenmc.github.io/cf4ocl/docs/latest/tut.html)
+* [cf4ocl 2.1.0 API](http://www.fakenmc.com/cf4ocl/docs/latest)
+* [Tutorial](http://www.fakenmc.com/cf4ocl/docs/latest/tut.html)
 
 ### Contributing to cf4ocl
 

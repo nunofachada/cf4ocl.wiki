@@ -46,11 +46,10 @@ framework.
 
 After [building _cf4ocl_ from source][build-source] the test scripts for the
 _cf4ocl_ examples and utilities are placed within the build directory in the
-`tests/examples` and `tests/utils` folders, respectively. The tests are
-performed with the `bats` command:
+`tests/examples` and `tests/utils` folders, respectively. The tests are invoked
+with the `bats` command:
 
-`$ bats ./test/examples`
-`$ bats ./test/utils`
+`$ bats ./test/examples ./test/utils`
 
 The main device used for the examples and utilities tests is specified in the
 same manner as in the unit tests, i.e., either in the build configuration and/or
@@ -88,7 +87,7 @@ of all _cf4ocl_ wrapper objects is logged in the debug stream, which is useful
 for tracking possible memory leaks.
 
 The library tests have a specific log domain, `ccl-tests`, which can be set
-alternatively or in tandem with the `cf4ocl2` domain. For example:
+alternatively or in combination with the `cf4ocl2` domain. For example:
 
 `$ G_MESSAGES_DEBUG=cf4ocl2,ccl-tests gtester -k ./test/lib/test_*`
 

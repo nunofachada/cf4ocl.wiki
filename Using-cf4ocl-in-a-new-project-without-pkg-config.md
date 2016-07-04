@@ -36,10 +36,10 @@ Download the following CMake library finder modules and place them in
 your local CMake modules folder (usually ${PROJECT_DIR}/cmake/Modules).
 
 * [LibFindMacros.cmake](https://github.com/Tronic/cmake-modules/blob/master/LibFindMacros.cmake)
-* [Findcf4ocl2.cmake](https://github.com/FakenMC/cf4ocl/blob/master/cmake/Modules/Findcf4ocl2.cmake)
+* [Findcf4ocl2.cmake](https://github.com/fakenmc/cf4ocl/blob/master/cmake/Modules/Findcf4ocl2.cmake)
 * [FindGLIB.cmake](https://github.com/WebKit/webkit/blob/master/Source/cmake/FindGLIB.cmake),
 or any other GLib finder module from the web.
-* [FindOpenCL.cmake](https://github.com/FakenMC/cf4ocl/blob/master/cmake/Modules/FindOpenCL.cmake):
+* [FindOpenCL.cmake](https://raw.githubusercontent.com/Kitware/CMake/master/Modules/FindOpenCL.cmake):
 this might not be required if the OpenCL headers are available system-wide.
 
 Then add the following lines to your `CMakeLists.txt` file:
@@ -139,4 +139,4 @@ one could do:
 
 This command will build (compile and link) the program. With Clang the
 command is the same, just replace `gcc` with `clang`. Try it with the
-[tutorial](http://fakenmc.github.io/cf4ocl/docs/latest/tut.html) program.
+[tutorial](http://www.fakenmc.com/cf4ocl/docs/latest/tut.html) program.
