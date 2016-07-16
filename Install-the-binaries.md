@@ -23,13 +23,18 @@ and, (b) developing _cf4ocl_ based applications.
 | Windows (development)       | GTK+ 3.x [32](http://www.gtk.org/download/win32.php) or/and [64](http://www.gtk.org/download/win64.php)-bit all-in-one bundles | [An OpenCL SDK](OpenCL implementations) |
 -->
 
-Binaries are provided for Linux (64 bits), Windows (32/64 bits) and Mac OSX
-(64 bits). These should be installed manually, and except for OSX, require that
-an ICD (OpenCL.dll/libOpenCL.so) supporting OpenCL >= 2.0 is previously
-installed. Windows binaries include a number of third-party DLLs required to run
-the utilities (i.e. GLib and friends). On Linux, GLib should be installed via
-the package manager. On OSX, GLib should be installed using
+Experimental binaries are provided for Linux (64 bits), Windows (32/64 bits) and
+Mac OS X (64 bits). These should be installed manually, and except for OS X,
+require that an ICD (OpenCL.dll/libOpenCL.so) supporting OpenCL >= 2.0 is
+previously installed. Windows binaries include a number of third-party DLLs
+required to run the utilities (i.e. GLib and friends). On Linux, GLib should be
+installed via the package manager. On OS X, GLib should be installed using
 [Homebrew](http://brew.sh/) or similar tool.
+
+**New** There is a [Homebrew formula](http://braumeister.org/formula/cf4ocl)
+formula for OS X. This is the recommended approach for installing _cf4ocl_ on
+OS X. Acknowledgements to [Jan-Gerd Tenberge](https://github.com/janten) for
+providing this formula.
 
 In the future, we hope to provide complete binary packages or simpler
 installation methods than building or installing from source. More specifically,
@@ -38,7 +43,7 @@ we're currently seeking help to:
 * Add _cf4ocl_ to [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=766080),
 Fedora and other Linux distributions.
 * Provide complete Linux binaries in deb, rpm and other packaging formats.
-* Have a [Homebrew](http://brew.sh/) formula for OS X.
+* ~~Have a [Homebrew](http://brew.sh/) formula for OS X.~~ *DONE*
 * Provide a Windows installer containing the required dependencies.
 
 At the moment, the CMake build process can produce Linux DEBs and RPMs, as well
