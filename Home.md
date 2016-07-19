@@ -18,7 +18,9 @@ help is also welcome in packaging _cf4ocl_, namely for:
 Fedora, Arch and other Linux distributions.
 * FreeBSD and other BSD distributions.
 * Provide binary packages for direct download (Linux, Windows, FreeBSD).
-* Provide a [Homebrew](http://brew.sh/) formula for OS X.
+* ~~Provide a [Homebrew](http://brew.sh/) formula for OS X.~~ There is a
+[Homebrew formula](http://braumeister.org/formula/cf4ocl) formula for OS X,
+courtesy of [Jan-Gerd Tenberge](https://github.com/janten).
 
 At the moment, the CMake build process can produce Linux DEBs and RPMs, as well
 as Windows .EXE installers. However the created packages are still not perfect
