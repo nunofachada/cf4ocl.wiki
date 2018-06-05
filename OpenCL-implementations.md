@@ -11,7 +11,7 @@
 * [Oclgrind](https://github.com/jrprice/Oclgrind) (open-source, virtual CPU)
 * [FreeOCL](https://github.com/zuzuf/freeocl) (open-source, CPU)
 * Portable Computing Language [pocl](https://github.com/pocl/pocl) (open-source, CPU), [Offical website](http://portablecl.org/), [on launchpad.net](https://launchpad.net/pocl)
-* [Beignet](http://www.freedesktop.org/wiki/Software/Beignet/), open-source OpenCL implementation for Intel GPUs in Linux
+* [Beignet](http://www.freedesktop.org/wiki/Software/Beignet/), open-source OpenCL implementation for Intel GPUs in Linux, [On GitHub](https://github.com/intel/beignet)
 * [NEO OpenCL driver](https://01.org/compute-runtime), [Intel(R) Graphics Compute Runtime for OpenCL(TM)](https://github.com/intel/compute-runtime)
 * [Mesa clover](https://people.freedesktop.org/~steckdenis/clover/), Gallium Compute Project
 * [ocl-icd](https://github.com/OCL-dev/ocl-icd) also [here](https://forge.imag.fr/projects/ocl-icd/), [for uUbuntu](https://packages.ubuntu.com/search?keywords=ocl-icd-opencl-dev)
