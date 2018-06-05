@@ -18,10 +18,11 @@
 * [MCSDK HPC 3.x OpenCL](http://processors.wiki.ti.com/index.php/MCSDK_HPC_3.x_OpenCL)
 * [AMD open source OpenCL driver stack for ROCm](https://github.com/RadeonOpenCompute/ROCK-Kernel-Driver), [AMD Radeon Open Compute Kernel driver](https://github.com/RadeonOpenCompute/ROCK-Kernel-Driver), [HCC : An open source C++ compiler for heterogeneous devices](https://github.com/RadeonOpenCompute/hcc) and [other parts](https://github.com/RadeonOpenCompute)
 * [COPRTHR](http://www.browndeertechnology.com/coprthr.htm) and [its Parallella fork](https://github.com/parallella/coprthr)
+* some open source drivers for Ubuntu:  [fglrx-updates](https://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=fglrx-updates) the Video driver for the AMD graphics accelerators, [nvidia-###-updates](https://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=nvidia+updates) Transitional package for nvidia
+
 
 # Other lists:
 * [wiki.gentoo.org](https://wiki.gentoo.org/wiki/OpenCL)
 * [iwocl.org](http://www.iwocl.org/resources/opencl-implementations/)
 * [khronos.org](https://www.khronos.org/opencl/resources)
 * [wiki.archlinux.org](https://wiki.archlinux.org/index.php/GPGPU)
-* some open source drivers for Ubuntu:  [fglrx-updates](https://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=fglrx-updates) the Video driver for the AMD graphics accelerators, [nvidia-###-updates](https://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=nvidia+updates) Transitional package for nvidia
