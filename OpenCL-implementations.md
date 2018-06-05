@@ -14,3 +14,8 @@
 * [Beignet](http://www.freedesktop.org/wiki/Software/Beignet/), open-source OpenCL implementation for Intel GPUs in Linux
 * [clover](https://people.freedesktop.org/~steckdenis/clover/), Gallium Compute Project
 * [ocl-icd](https://github.com/OCL-dev/ocl-icd)
+* [Intel(R) Graphics Compute Runtime for OpenCL(TM)](https://github.com/intel/compute-runtime)
+* [MCSDK HPC 3.x OpenCL](http://processors.wiki.ti.com/index.php/MCSDK_HPC_3.x_OpenCL)
+* [AMD open source OpenCL driver stack for ROCm](https://github.com/RadeonOpenCompute/ROCK-Kernel-Driver), [AMD Radeon Open Compute Kernel driver](https://github.com/RadeonOpenCompute/ROCK-Kernel-Driver), [HCC : An open source C++ compiler for heterogeneous devices](https://github.com/RadeonOpenCompute/hcc) and [other parts](https://github.com/RadeonOpenCompute)
+* [COPRTHR](http://www.browndeertechnology.com/coprthr.htm) and [its Parallella fork](https://github.com/parallella/coprthr)
+* []()
