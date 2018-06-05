@@ -18,4 +18,3 @@
 * [MCSDK HPC 3.x OpenCL](http://processors.wiki.ti.com/index.php/MCSDK_HPC_3.x_OpenCL)
 * [AMD open source OpenCL driver stack for ROCm](https://github.com/RadeonOpenCompute/ROCK-Kernel-Driver), [AMD Radeon Open Compute Kernel driver](https://github.com/RadeonOpenCompute/ROCK-Kernel-Driver), [HCC : An open source C++ compiler for heterogeneous devices](https://github.com/RadeonOpenCompute/hcc) and [other parts](https://github.com/RadeonOpenCompute)
 * [COPRTHR](http://www.browndeertechnology.com/coprthr.htm) and [its Parallella fork](https://github.com/parallella/coprthr)
-* []()
