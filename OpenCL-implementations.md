@@ -22,6 +22,7 @@
 
 
 # Other lists:
+* [wikipedia.org](https://en.wikipedia.org/wiki/OpenCL#Implementations)
 * [wiki.gentoo.org](https://wiki.gentoo.org/wiki/OpenCL)
 * [iwocl.org](http://www.iwocl.org/resources/opencl-implementations/)
 * [khronos.org](https://www.khronos.org/opencl/resources)
