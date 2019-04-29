@@ -49,14 +49,14 @@ _cf4ocl_ examples and utilities are placed within the build directory in the
 `tests/examples` and `tests/utils` folders, respectively. The tests are invoked
 with the `bats` command:
 
-`$ bats ./test/examples ./test/utils`
+`$ bats ./tests/examples ./tests/utils`
 
 The main device used for the examples and utilities tests is specified in the
 same manner as in the unit tests, i.e., either in the build configuration and/or
 as an environment variable. For example, the following command runs the
 utilities tests against device #2:
 
-`$ CCL_TEST_DEVICE_INDEX=2 bats ./test/utils`
+`$ CCL_TEST_DEVICE_INDEX=2 bats ./tests/utils`
 
 On Windows, within the [MSYS2] shell, the `bats` command may have to be invoked
 as `/usr/local/libexec/bats`.
