@@ -1,11 +1,11 @@
 ### Installing cf4ocl
 
-* [Build and install from source](Build and install from source)
-* [Install the binaries](Install the binaries)
+* [Build and install from source](Build-and-install-from-source.md)
+* [Install the binaries](Install-the-binaries.md)
 
 ### Using cf4ocl
 
-* [Using cf4ocl in a new project](Using cf4ocl in a new project)
+* [Using cf4ocl in a new project](Using-cf4ocl-in-a-new-project.md)
 * [cf4ocl 2.1.0 API](http://www.fakenmc.com/cf4ocl/docs/latest)
 * [Tutorial](http://www.fakenmc.com/cf4ocl/docs/latest/tut.html)
 
