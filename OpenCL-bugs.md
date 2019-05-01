@@ -1,7 +1,14 @@
 This page lists bugs detected by [testing](Testing) _cf4ocl_ on a number of
-OpenCL implementations. It is not an exaustive list of bugs.
+OpenCL implementations. It is not an exhaustive list of bugs.
 
-_Last updated: 29 June 2016._
+_Last check: 1 May 2019_
+
+### POCL
+
+* No issues
+* Version tested: 1.3
+
+_Last check: 29 June 2016_
 
 ### NVidia
 
@@ -82,12 +89,6 @@ _Last updated: 29 June 2016._
 * Issue 1
   * Hangs with events from different queues.
   * Tested with ODROID-XU4.
-
-### POCL
-
-* A large number of tests fail with this OpenCL implementation, mainly due to
-  unimplemented features.
-* Tested commit 0430d7ce (Jun 9 2016) from master branch on Linux.
 
 [clEnqueueBarrierWithWaitList]: https://www.khronos.org/registry/cl/sdk/1.2/docs/man/xhtml/clEnqueueBarrierWithWaitList.html
 [clGetEventInfo]: https://www.khronos.org/registry/cl/sdk/1.2/docs/man/xhtml/clGetEventInfo.html
