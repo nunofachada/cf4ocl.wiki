@@ -8,7 +8,7 @@ are placed in the `tests/lib` folder within the build directory. These
 executables can be invoked directly one by one, or can be invoked simultaneously
 using the [gtester] tool, e.g.:
 
-`$ gtester -k ./test/lib/test_*`
+`$ gtester -k ./tests/lib/test_*`
 
 The `-k` switch orders [gtester] to keep running tests even if a test fails. The
 tests are exaustive and have uncovered a number of [bugs] in several
@@ -31,7 +31,7 @@ The default device to be used in most tests is defined with the
 `CCL_TEST_DEVICE_INDEX` environment variable. For example, the following command
 runs the tests against device #2:
 
-`$ CCL_TEST_DEVICE_INDEX=2 gtester -k ./test/lib/test_*`
+`$ CCL_TEST_DEVICE_INDEX=2 gtester -k ./tests/lib/test_*`
 
 The index of all devices present in the system can be determined with the
 `ccl_devinfo` utility:
@@ -89,7 +89,7 @@ for tracking possible memory leaks.
 The library tests have a specific log domain, `ccl-tests`, which can be set
 alternatively or in combination with the `cf4ocl2` domain. For example:
 
-`$ G_MESSAGES_DEBUG=cf4ocl2,ccl-tests gtester -k ./test/lib/test_*`
+`$ G_MESSAGES_DEBUG=cf4ocl2,ccl-tests gtester -k ./tests/lib/test_*`
 
 [bats]: https://github.com/sstephenson/bats "Bats: Bash Automated Testing System"
 [build-source]: Build-and-install-from-source#buildfromsource "Build and install from source"
