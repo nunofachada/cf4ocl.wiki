@@ -12,6 +12,11 @@ OpenCL implementations. It is not an exhaustive list of bugs.
 * Issues:
   * Seg. fault in function `clEnqueueCopyBufferRect()`, needs further checks
 
+### AMD ROCm (GPU)
+
+* ROCm 2.3.14, Ubuntu 18.04.2 amd64, 2 May 2019
+* No issues found
+
 ### NVidia
 
 * Test date: 29 June 2016
@@ -26,7 +31,7 @@ OpenCL implementations. It is not an exhaustive list of bugs.
   * This issue occurs with both Windows (e.g. 368.22) and Linux (e.g. 364.19)
     drivers.
 
-### AMD APP SDK (CPU Runtime)
+### AMD APP SDK (CPU)
 
 * AMD APP SDK 3.0, Linux and Windows, 29 June 2016
 * No issues
@@ -36,7 +41,7 @@ OpenCL implementations. It is not an exhaustive list of bugs.
 * Ubuntu 14.04, 29 June 2016
 * No issues
 
-### Oclgrind
+### Oclgrind (CPU)
 
 * Test date: 29 June 2016
 * [Issue 1][oclgrind-bug93]
