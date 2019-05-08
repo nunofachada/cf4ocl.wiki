@@ -1,5 +1,5 @@
 * Encoding: UTF-8
-* Tabs: real tabs, no spaces
+* Indentation: 4 spaces (no tabs)
 * Line size limit: 80 chars
 * Newlines: Unix style, i.e. LF or `\n`
 * Code documentation: Doxygen style with @ for tags
